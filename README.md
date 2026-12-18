@@ -1,5 +1,13 @@
 # fanbox-downloader
 
+> [!IMPORTANT]
+> このブックマークレットの更新は終了しました。
+> 配布ページは残しますが、FANBOX の変更で動かなくなっても修正しません。
+> Chrome や Edge では、後継の拡張機能 [fanbox-downloader-extension](https://github.com/ValerianDillon/fanbox-downloader-extension) を使ってください。
+>
+> 使い続ける場合は、他の人から受け取った JSON を貼り付けないでください。
+> JSON の中の HTML を検証せずに ZIP へ保存するため、保存した HTML を開いたときに意図しないスクリプトが動くおそれがあります。
+
 pixiv FANBOXの投稿を投稿毎にフォルダ分け、ZIPとして一括ダウンロードするブックマークレット。
 
 [darekasan/fanbox-downloader](https://github.com/darekasan/fanbox-downloader) を元に
